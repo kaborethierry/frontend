@@ -1,0 +1,56 @@
+.conference-card {
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  }
+  
+  .conference-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  }
+  
+  .card-icon {
+    font-size: 40px;
+    color: #D4AF37;
+    margin-bottom: 20px;
+  }
+  
+  .card-title {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #1F2937;
+  }
+  
+  .card-description {
+    font-size: 16px;
+    color: #374151;
+    margin-bottom: 20px;
+    line-height: 1.5;
+  }
+  
+  .card-meta {
+    font-size: 14px;
+    color: #6B7280;
+    margin-bottom: 20px;
+  }
+  
+  .btn-reserve {
+    background: transparent;
+    border: 2px solid #D4AF37;
+    color: #D4AF37;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .btn-reserve:hover {
+    background: #D4AF37;
+    color: #fff;
+  }
+  

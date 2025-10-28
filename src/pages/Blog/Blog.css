@@ -1,0 +1,120 @@
+.blog {
+    background: #ffffff;
+    padding: 100px 5%;
+  }
+  
+  .section-title {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 60px;
+    text-align: center;
+    color: #1F2937;
+  }
+  
+  .blog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+  }
+  
+  .blog-card {
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+  }
+  
+  .blog-card:hover {
+    transform: translateY(-8px);
+  }
+  
+  .blog-image {
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .blog-image img {
+    width: 100%;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+    transition: transform 0.3s ease;
+  }
+  
+  .blog-card:hover .blog-image img {
+    transform: scale(1.05);
+  }
+  
+  /* Badge catégories */
+  .badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #fff;
+  }
+  
+  .badge.leadership {
+    background: #D4AF37; /* or */
+  }
+  
+  .badge.digital {
+    background: #1E3A8A; /* bleu */
+  }
+  
+  .badge.développement-personnel {
+    background: #10B981; /* vert */
+  }
+  
+  .blog-content {
+    padding: 20px;
+  }
+  
+  .blog-title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #1F2937;
+  }
+  
+  .blog-date {
+    font-size: 14px;
+    color: #6B7280;
+    margin-bottom: 15px;
+  }
+  
+  .blog-excerpt {
+    font-size: 16px;
+    color: #374151;
+    margin-bottom: 20px;
+    line-height: 1.5;
+  }
+  
+  .blog-link {
+    font-weight: bold;
+    color: #D4AF37;
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+  
+  .blog-link:hover {
+    color: #b38e2f;
+  }
+  
+  /* Responsive */
+  @media (max-width: 1024px) {
+    .blog-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .blog-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+  
